@@ -1,0 +1,5 @@
+2025-12-10 09:15:30 [ERROR] [server.py:234] - 端口8080已被占用
+2025-12-10 09:16:45 [ERROR] [handler.py:156] - 处理客户端请求时发生异常
+2025-12-10 09:17:20 [WARNING] [security.py:89] - 检测到可疑登录尝试
+2025-12-10 09:18:55 [ERROR] [database.py:312] - SQL执行错误: Table 'users' doesn't exist
+2025-12-10 09:19:30 [ERROR] [auth.py:201] - JWT令牌验证失败
